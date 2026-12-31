@@ -1,207 +1,220 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SWEET CRUST | Bakery & Cakes</title>
-
+<title>WriteWise | Handwriting Analysis</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#fffaf4;color:#38251c}
-
-header{
-background:#38251c;color:white;padding:20px 7%;
-display:flex;justify-content:space-between;align-items:center;
-position:sticky;top:0;z-index:10
-}
-.logo{font-size:24px;font-weight:bold;color:#f4bd82}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
-nav a:hover{color:#f4bd82}
-
-.hero{
-min-height:500px;padding:90px 8%;
-display:flex;align-items:center;
-background:linear-gradient(90deg,#29170ddd,#29170d55),
-url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=85') center/cover
-}
-.hero-content{max-width:600px;color:white}
-.hero h1{font-size:58px;line-height:1.1}
-.hero h1 span{color:#f4bd82}
-.hero p{font-size:18px;line-height:1.7;margin:20px 0 28px;color:#f5e6d9}
-.btn{
-display:inline-block;background:#e8aa70;color:#38251c;
-padding:14px 25px;border-radius:6px;text-decoration:none;font-weight:bold
-}
-
-section{padding:70px 8%}
-.heading{text-align:center;font-size:34px;margin-bottom:38px}
-.heading span{color:#bd7946}
-.intro{text-align:center;color:#806c60;margin:-20px 0 35px}
-
-.products{
-display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px
-}
-.card{
-background:white;border:1px solid #eadbce;border-radius:13px;
-overflow:hidden;box-shadow:0 5px 20px #38251c0d;transition:.3s
-}
-.card:hover{transform:translateY(-5px)}
-.card img{width:100%;height:220px;object-fit:cover;display:block}
-.info{padding:20px}
-.tag{
-display:inline-block;background:#f8e9db;color:#9c5c31;
-padding:6px 11px;border-radius:20px;font-size:12px;margin-bottom:12px
-}
-.info h3{font-size:21px;margin-bottom:8px}
-.info p{color:#806c60;line-height:1.5}
-.price{color:#a45d32;font-size:23px;font-weight:bold;margin:15px 0}
-.order{
-display:block;text-align:center;background:#38251c;color:white;
-padding:12px;text-decoration:none;border-radius:6px;font-weight:bold;margin-top:15px
-}
-.order:hover{background:#a45d32}
-
-.about{background:#f4e8dc;text-align:center}
-.about p{max-width:750px;margin:auto;color:#70594b;line-height:1.8;font-size:17px}
-.features{
-display:flex;justify-content:center;gap:50px;flex-wrap:wrap;margin-top:35px
-}
-.features strong{display:block;font-size:25px;color:#a45d32;margin-bottom:8px}
-
-.contact{text-align:center}
-.contact p{color:#806c60;margin:12px}
-
-.whatsapp{
-position:fixed;bottom:22px;right:20px;
-background:#25D366;color:white;padding:15px 20px;
-border-radius:35px;text-decoration:none;font-weight:bold;
-z-index:999;box-shadow:0 4px 15px #0004
-}
-.whatsapp:hover{background:#159b49}
-
-footer{background:#38251c;color:#eee;text-align:center;padding:25px;font-size:14px}
-
-@media(max-width:600px){
-header{flex-wrap:wrap;gap:12px;padding:17px 5%}
-.logo{font-size:20px}
-nav a{margin-left:9px;font-size:12px}
-.hero{min-height:420px;padding:70px 7%}
-.hero h1{font-size:42px}
-section{padding:55px 6%}
-.heading{font-size:28px}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf9f6;color:#24243a;line-height:1.6}
+header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;border-bottom:1px solid #eee}
+.logo{font-size:25px;font-weight:800;color:#6346bd}
+nav a{margin-left:18px;text-decoration:none;color:#333;font-size:14px}
+.hero{padding:85px 8%;background:linear-gradient(120deg,#eee9ff,#faf9f6);text-align:center}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.15;margin:15px 0}
+.hero p{max-width:600px;margin:0 auto 25px;color:#626176}
+.btn{display:inline-block;background:#6748c5;color:white;padding:13px 25px;border-radius:9px;text-decoration:none;border:0;cursor:pointer;font-weight:bold}
+section{padding:65px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;margin-bottom:8px}
+.heading p{color:#777}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:15px;border:1px solid #eee;box-shadow:0 5px 20px #24243a08}
+.card h3{margin:12px 0}
+.card p{color:#777;font-size:14px}
+.icon{font-size:30px}
+.price{background:#f0ecff;text-align:center;border:1px solid #ded5ff;max-width:440px;margin:auto;border-radius:18px;padding:35px}
+.amount{font-size:48px;font-weight:800;color:#6748c5}
+.formbox{max-width:650px;margin:auto;background:white;padding:30px;border-radius:16px;border:1px solid #eee}
+label{display:block;margin:17px 0 6px;font-weight:bold}
+input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font:inherit}
+input[type=file]{background:#fafafa}
+.note{font-size:12px;color:#777;margin-top:7px}
+.payment{background:#f6f3ff;border-radius:12px;padding:20px;margin:20px 0}
+.payment h3{margin-bottom:8px}
+footer{background:#25233b;color:white;padding:40px 8%;text-align:center}
+footer a{color:#d7caff}
+.small{font-size:13px;color:#888}
+@media(max-width:650px){nav a{margin-left:8px;font-size:12px}header{padding:15px 4%}.hero{padding:65px 6%}section{padding:50px 6%}}
 </style>
 </head>
-
 <body>
 
 <header>
-<div class="logo">SWEET CRUST 🍰</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#menu">Menu</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
+ <div class="logo">✍ WriteWise</div>
+ <nav>
+  <a href="#services">Services</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#order">Order</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<div class="hero" id="home">
-<div class="hero-content">
-<h1>FRESHLY BAKED.<br><span>BEAUTIFULLY MADE.</span></h1>
-<p>Discover delicious cakes, pastries and sweet treats made for life's special moments.</p>
-<a href="#menu" class="btn">EXPLORE OUR MENU</a>
-</div>
-</div>
-
-<section id="menu">
-<h2 class="heading">OUR <span>SWEET MENU</span></h2>
-<p class="intro">A little sweetness makes every day special.</p>
-
-<div class="products">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate cake">
-<div class="info">
-<span class="tag">BESTSELLER</span>
-<h3>Chocolate Truffle Cake</h3>
-<p>Rich chocolate layers with smooth truffle cream.</p>
-<div class="price">₹599</div>
-<a class="order" href="#contact">ENQUIRE NOW</a>
-</div>
+<div class="hero">
+ <p>WELCOME TO WRITEWISE</p>
+ <h1>Understand Your<br>Handwriting Better.</h1>
+ <p>Get a personalised review of your handwriting, including readability, spacing, consistency and practical suggestions to improve your writing.</p>
+ <a href="#order" class="btn">Get Your Analysis →</a>
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Strawberry dessert">
-<div class="info">
-<span class="tag">CUSTOMER FAVOURITE</span>
-<h3>Strawberry Delight</h3>
-<p>Sweet strawberry flavours with creamy goodness.</p>
-<div class="price">₹499</div>
-<a class="order" href="#contact">ENQUIRE NOW</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85" alt="Chocolate donuts">
-<div class="info">
-<span class="tag">FRESHLY MADE</span>
-<h3>Chocolate Donuts</h3>
-<p>Soft, fluffy donuts with delicious chocolate topping.</p>
-<div class="price">₹99</div>
-<a class="order" href="#contact">ENQUIRE NOW</a>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=900&q=85" alt="Cupcakes">
-<div class="info">
-<span class="tag">SWEET TREATS</span>
-<h3>Vanilla Cupcakes</h3>
-<p>Soft vanilla cupcakes with creamy frosting.</p>
-<div class="price">₹79</div>
-<a class="order" href="#contact">ENQUIRE NOW</a>
-</div>
-</div>
-
-</div>
+<section id="services">
+ <div class="heading">
+  <h2>What We Offer</h2>
+  <p>A detailed review of your handwriting.</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <div class="icon">✍️</div>
+   <h3>Writing Style</h3>
+   <p>Observations about letter formation and writing consistency.</p>
+  </div>
+  <div class="card">
+   <div class="icon">📖</div>
+   <h3>Readability</h3>
+   <p>Review of how clear and easy your writing is to read.</p>
+  </div>
+  <div class="card">
+   <div class="icon">📏</div>
+   <h3>Spacing & Alignment</h3>
+   <p>Observations about spacing between letters, words and lines.</p>
+  </div>
+  <div class="card">
+   <div class="icon">💡</div>
+   <h3>Improvement Tips</h3>
+   <p>Useful suggestions to help improve your handwriting.</p>
+  </div>
+ </div>
 </section>
 
-<section class="about" id="about">
-<h2 class="heading">MADE WITH <span>LOVE</span></h2>
-<p>Welcome to Sweet Crust, a sample bakery brand concept celebrating the joy of freshly baked treats. From beautiful celebration cakes to everyday desserts, there's something sweet for every occasion.</p>
-<div class="features">
-<div><strong>FRESH</strong>Daily inspiration</div>
-<div><strong>CREATIVE</strong>Beautiful cakes</div>
-<div><strong>SWEET</strong>Happy moments</div>
-</div>
+<section id="pricing">
+ <div class="heading">
+  <h2>Simple & Transparent Pricing</h2>
+  <p>One price, personalised service.</p>
+ </div>
+ <div class="price">
+  <p>PERSONAL HANDWRITING REVIEW</p>
+  <div class="amount">₹200</div>
+  <p>One-time payment</p>
+  <br>
+  <p>✓ Personalised analysis</p>
+  <p>✓ Readability assessment</p>
+  <p>✓ Writing improvement suggestions</p>
+  <p>✓ Report through email and WhatsApp</p>
+  <br>
+  <a class="btn" href="#order">Order Now</a>
+ </div>
 </section>
 
-<section id="contact" class="contact">
-<h2 class="heading">LET'S <span>CONNECT</span></h2>
-<p>Have a celebration coming up? Enquire about your favourite treats!</p>
-<p>Phone: +91 00000 00000</p>
-<p>Email: hello@sweetcrust.example</p>
-<p>Location: Your Bakery Address</p>
-<p style="font-size:12px;margin-top:20px">
-Sample demo details. Replace with real bakery information when authorised.
-</p>
+<section id="order">
+ <div class="heading">
+  <h2>Submit Your Handwriting</h2>
+  <p>Complete the details below to request your analysis.</p>
+ </div>
+
+ <div class="formbox">
+  <form id="orderForm">
+   <label>Your Name</label>
+   <input id="name" required placeholder="Enter your name">
+
+   <label>Email Address</label>
+   <input id="email" type="email" required placeholder="your@email.com">
+
+   <label>WhatsApp Number</label>
+   <input id="phone" type="tel" required placeholder="Your WhatsApp number">
+
+   <label>Upload Handwriting Photo</label>
+   <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+   <p class="note">Upload a clear photo of your handwriting. Avoid including personal or sensitive information.</p>
+
+   <label>Additional Instructions (optional)</label>
+   <textarea id="message" rows="3" placeholder="Anything you want us to know?"></textarea>
+
+   <div class="payment">
+    <h3>💳 Payment Details</h3>
+    <p>Service price: <strong>₹200</strong></p>
+    <p>Payment method: UPI</p>
+    <p class="note">Replace the placeholder UPI details with your guardian-approved business payment details before publishing.</p>
+    <p><strong>UPI ID: [YOUR UPI ID]</strong></p>
+    <p>Payment must be verified before analysis begins.</p>
+   </div>
+
+   <button class="btn" type="submit" style="width:100%">Continue to WhatsApp →</button>
+   <p class="note">After continuing, attach your handwriting photo and payment proof in WhatsApp. You can also email the photo and payment reference.</p>
+  </form>
+ </div>
 </section>
 
-<a class="whatsapp"
-href="https://wa.me/910000000000?text=Hello%20Sweet%20Crust%2C%20I%20would%20like%20to%20enquire%20about%20cakes."
-target="_blank" rel="noopener">
-💬 WhatsApp Enquiry
-</a>
+<section>
+ <div class="heading">
+  <h2>How It Works</h2>
+  <p>Four simple steps.</p>
+ </div>
+ <div class="cards">
+  <div class="card"><h3>01. Submit</h3><p>Send your handwriting photo and contact details.</p></div>
+  <div class="card"><h3>02. Pay</h3><p>Pay ₹200 through the approved UPI account.</p></div>
+  <div class="card"><h3>03. Analysis</h3><p>Our team reviews your handwriting characteristics.</p></div>
+  <div class="card"><h3>04. Receive</h3><p>Receive your report through email and WhatsApp.</p></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="heading">
+  <h2>Customer Support</h2>
+  <p>Have a question? Contact our support team.</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <h3>📱 WhatsApp Support</h3>
+   <p>For orders and general questions.</p>
+   <br><a class="btn" href="https://wa.me/91YOURNUMBER">Contact Us</a>
+  </div>
+  <div class="card">
+   <h3>📧 Email Support</h3>
+   <p>For questions and report delivery.</p>
+   <br><a class="btn" href="mailto:YOUR_EMAIL@gmail.com">Email Us</a>
+  </div>
+ </div>
+</section>
 
 <footer>
-© 2026 SWEET CRUST | BAKERY & CAKES
-<br><br>
-Freshly Baked. Beautifully Made.
-<br><br>
-Sample Demo Website
+ <div class="logo" style="color:#cbbaff">✍ WriteWise</div>
+ <p>Helping you understand and improve your handwriting.</p>
+ <p class="small" style="color:#ccc;margin-top:15px">
+  Handwriting observations are educational, not scientific personality or intelligence assessments.
+  <br>Customer information is used only to process requests and should be handled securely.
+ </p>
+ <p class="small" style="color:#ccc;margin-top:15px">© 2026 WriteWise. All rights reserved.</p>
 </footer>
 
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("name").value.trim();
+ const email=document.getElementById("email").value.trim();
+ const phone=document.getElementById("phone").value.trim();
+ const photo=document.getElementById("photo").files[0];
+ const message=document.getElementById("message").value.trim();
+
+ if(!photo){alert("Please select a handwriting photo.");return;}
+ if(photo.size>5*1024*1024){alert("Please upload an image smaller than 5 MB.");return;}
+
+ const text=
+ "Hello WriteWise! I want to order a handwriting analysis.\n\n"+
+ "Name: "+name+
+ "\nEmail: "+email+
+ "\nPhone: "+phone+
+ "\nService: Handwriting Analysis"+
+ "\nPrice: Rs. 200"+
+ "\nNotes: "+message+
+ "\n\nI will attach my handwriting photo and payment reference.";
+
+ // Replace with your actual WhatsApp business number.
+ const businessNumber="91YOURNUMBER";
+ window.open("https://wa.me/"+businessNumber+"?text="+encodeURIComponent(text),"_blank");
+ alert("Please attach your handwriting photo and payment proof in WhatsApp. You can also email the photo to our support address.");
+});
+</script>
 </body>
 </html>
-
