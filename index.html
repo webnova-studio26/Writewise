@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWEET CRUST | Bakery & Cakes</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fffaf4;color:#38251c}
+
+header{
+background:#38251c;color:white;padding:20px 7%;
+display:flex;justify-content:space-between;align-items:center;
+position:sticky;top:0;z-index:10
+}
+.logo{font-size:24px;font-weight:bold;color:#f4bd82}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:#f4bd82}
+
+.hero{
+min-height:500px;padding:90px 8%;
+display:flex;align-items:center;
+background:linear-gradient(90deg,#29170ddd,#29170d55),
+url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=85') center/cover
+}
+.hero-content{max-width:600px;color:white}
+.hero h1{font-size:58px;line-height:1.1}
+.hero h1 span{color:#f4bd82}
+.hero p{font-size:18px;line-height:1.7;margin:20px 0 28px;color:#f5e6d9}
+.btn{
+display:inline-block;background:#e8aa70;color:#38251c;
+padding:14px 25px;border-radius:6px;text-decoration:none;font-weight:bold
+}
+
+section{padding:70px 8%}
+.heading{text-align:center;font-size:34px;margin-bottom:38px}
+.heading span{color:#bd7946}
+.intro{text-align:center;color:#806c60;margin:-20px 0 35px}
+
+.products{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px
+}
+.card{
+background:white;border:1px solid #eadbce;border-radius:13px;
+overflow:hidden;box-shadow:0 5px 20px #38251c0d;transition:.3s
+}
+.card:hover{transform:translateY(-5px)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.info{padding:20px}
+.tag{
+display:inline-block;background:#f8e9db;color:#9c5c31;
+padding:6px 11px;border-radius:20px;font-size:12px;margin-bottom:12px
+}
+.info h3{font-size:21px;margin-bottom:8px}
+.info p{color:#806c60;line-height:1.5}
+.price{color:#a45d32;font-size:23px;font-weight:bold;margin:15px 0}
+.order{
+display:block;text-align:center;background:#38251c;color:white;
+padding:12px;text-decoration:none;border-radius:6px;font-weight:bold;margin-top:15px
+}
+.order:hover{background:#a45d32}
+
+.about{background:#f4e8dc;text-align:center}
+.about p{max-width:750px;margin:auto;color:#70594b;line-height:1.8;font-size:17px}
+.features{
+display:flex;justify-content:center;gap:50px;flex-wrap:wrap;margin-top:35px
+}
+.features strong{display:block;font-size:25px;color:#a45d32;margin-bottom:8px}
+
+.contact{text-align:center}
+.contact p{color:#806c60;margin:12px}
+
+.whatsapp{
+position:fixed;bottom:22px;right:20px;
+background:#25D366;color:white;padding:15px 20px;
+border-radius:35px;text-decoration:none;font-weight:bold;
+z-index:999;box-shadow:0 4px 15px #0004
+}
+.whatsapp:hover{background:#159b49}
+
+footer{background:#38251c;color:#eee;text-align:center;padding:25px;font-size:14px}
+
+@media(max-width:600px){
+header{flex-wrap:wrap;gap:12px;padding:17px 5%}
+.logo{font-size:20px}
+nav a{margin-left:9px;font-size:12px}
+.hero{min-height:420px;padding:70px 7%}
+.hero h1{font-size:42px}
+section{padding:55px 6%}
+.heading{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">SWEET CRUST 🍰</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>FRESHLY BAKED.<br><span>BEAUTIFULLY MADE.</span></h1>
+<p>Discover delicious cakes, pastries and sweet treats made for life's special moments.</p>
+<a href="#menu" class="btn">EXPLORE OUR MENU</a>
+</div>
+</div>
+
+<section id="menu">
+<h2 class="heading">OUR <span>SWEET MENU</span></h2>
+<p class="intro">A little sweetness makes every day special.</p>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate cake">
+<div class="info">
+<span class="tag">BESTSELLER</span>
+<h3>Chocolate Truffle Cake</h3>
+<p>Rich chocolate layers with smooth truffle cream.</p>
+<div class="price">₹599</div>
+<a class="order" href="#contact">ENQUIRE NOW</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Strawberry dessert">
+<div class="info">
+<span class="tag">CUSTOMER FAVOURITE</span>
+<h3>Strawberry Delight</h3>
+<p>Sweet strawberry flavours with creamy goodness.</p>
+<div class="price">₹499</div>
+<a class="order" href="#contact">ENQUIRE NOW</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85" alt="Chocolate donuts">
+<div class="info">
+<span class="tag">FRESHLY MADE</span>
+<h3>Chocolate Donuts</h3>
+<p>Soft, fluffy donuts with delicious chocolate topping.</p>
+<div class="price">₹99</div>
+<a class="order" href="#contact">ENQUIRE NOW</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=900&q=85" alt="Cupcakes">
+<div class="info">
+<span class="tag">SWEET TREATS</span>
+<h3>Vanilla Cupcakes</h3>
+<p>Soft vanilla cupcakes with creamy frosting.</p>
+<div class="price">₹79</div>
+<a class="order" href="#contact">ENQUIRE NOW</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="heading">MADE WITH <span>LOVE</span></h2>
+<p>Welcome to Sweet Crust, a sample bakery brand concept celebrating the joy of freshly baked treats. From beautiful celebration cakes to everyday desserts, there's something sweet for every occasion.</p>
+<div class="features">
+<div><strong>FRESH</strong>Daily inspiration</div>
+<div><strong>CREATIVE</strong>Beautiful cakes</div>
+<div><strong>SWEET</strong>Happy moments</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="heading">LET'S <span>CONNECT</span></h2>
+<p>Have a celebration coming up? Enquire about your favourite treats!</p>
+<p>Phone: +91 00000 00000</p>
+<p>Email: hello@sweetcrust.example</p>
+<p>Location: Your Bakery Address</p>
+<p style="font-size:12px;margin-top:20px">
+Sample demo details. Replace with real bakery information when authorised.
+</p>
+</section>
+
+<a class="whatsapp"
+href="https://wa.me/910000000000?text=Hello%20Sweet%20Crust%2C%20I%20would%20like%20to%20enquire%20about%20cakes."
+target="_blank" rel="noopener">
+💬 WhatsApp Enquiry
+</a>
+
+<footer>
+© 2026 SWEET CRUST | BAKERY & CAKES
+<br><br>
+Freshly Baked. Beautifully Made.
+<br><br>
+Sample Demo Website
+</footer>
+
+</body>
+</html>
+
