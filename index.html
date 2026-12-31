@@ -3,40 +3,45 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WriteWise | Handwriting Analysis</title>
+<meta name="description" content="Explore traditional graphology-inspired handwriting interpretations with WriteWise. Personalised entertainment reports for ₹200.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#faf9f6;color:#24243a;line-height:1.6}
-header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;border-bottom:1px solid #eee}
-.logo{font-size:25px;font-weight:800;color:#6346bd}
-nav a{margin-left:18px;text-decoration:none;color:#333;font-size:14px}
-.hero{padding:85px 8%;background:linear-gradient(120deg,#eee9ff,#faf9f6);text-align:center}
-.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.15;margin:15px 0}
-.hero p{max-width:600px;margin:0 auto 25px;color:#626176}
-.btn{display:inline-block;background:#6748c5;color:white;padding:13px 25px;border-radius:9px;text-decoration:none;border:0;cursor:pointer;font-weight:bold}
-section{padding:65px 8%}
+body{font-family:Arial,sans-serif;background:#fbf9f6;color:#29263b;line-height:1.65}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:800;color:#7152bc}
+nav a{color:#393448;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:90px 8%;text-align:center;background:linear-gradient(135deg,#eee8ff,#fffaf5)}
+.tag{color:#7855bf;font-weight:bold;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(40px,7vw,66px);line-height:1.15;margin:20px 0}
+.hero p{max-width:620px;margin:0 auto 28px;color:#6d6879}
+.btn{display:inline-block;background:#7152bc;color:white;text-decoration:none;border:0;border-radius:9px;padding:14px 25px;font-weight:bold;cursor:pointer}
+.btn:hover{background:#563b9e}
+section{padding:70px 8%}
 .heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:30px;margin-bottom:8px}
+.heading h2{font-size:32px;margin-bottom:8px}
 .heading p{color:#777}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:15px;border:1px solid #eee;box-shadow:0 5px 20px #24243a08}
-.card h3{margin:12px 0}
-.card p{color:#777;font-size:14px}
-.icon{font-size:30px}
-.price{background:#f0ecff;text-align:center;border:1px solid #ded5ff;max-width:440px;margin:auto;border-radius:18px;padding:35px}
-.amount{font-size:48px;font-weight:800;color:#6748c5}
-.formbox{max-width:650px;margin:auto;background:white;padding:30px;border-radius:16px;border:1px solid #eee}
-label{display:block;margin:17px 0 6px;font-weight:bold}
-input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;border:1px solid #eee;border-radius:15px;padding:25px;box-shadow:0 6px 22px #29263b08}
+.card .emoji{font-size:32px}
+.card h3{margin:12px 0 8px}
+.card p{font-size:14px;color:#777}
+.price{max-width:440px;margin:auto;text-align:center;background:white;border:1px solid #e5dcfa;border-radius:18px;padding:35px}
+.amount{font-size:54px;color:#7152bc;font-weight:800}
+.formbox{max-width:680px;margin:auto;background:white;border:1px solid #eee;padding:30px;border-radius:16px}
+label{display:block;font-weight:bold;margin:17px 0 7px}
+input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font:inherit}
 input[type=file]{background:#fafafa}
-.note{font-size:12px;color:#777;margin-top:7px}
-.payment{background:#f6f3ff;border-radius:12px;padding:20px;margin:20px 0}
-.payment h3{margin-bottom:8px}
-footer{background:#25233b;color:white;padding:40px 8%;text-align:center}
-footer a{color:#d7caff}
-.small{font-size:13px;color:#888}
-@media(max-width:650px){nav a{margin-left:8px;font-size:12px}header{padding:15px 4%}.hero{padding:65px 6%}section{padding:50px 6%}}
+.payment{background:#f3efff;padding:20px;border-radius:12px;margin:22px 0}
+.note{font-size:12px;color:#777;margin-top:8px}
+.warning{max-width:760px;margin:25px auto;background:#fff8e9;border:1px solid #f1dfb5;border-radius:12px;padding:18px;color:#66552e;font-size:13px}
+footer{background:#29263b;color:white;text-align:center;padding:40px 8%}
+footer p{color:#ccc;font-size:13px;margin-top:10px}
+@media(max-width:650px){
+header{padding:0 4%}nav a{margin-left:8px;font-size:12px}
+section{padding:50px 6%}.hero{padding:65px 6%}
+}
 </style>
 </head>
 <body>
@@ -44,147 +49,159 @@ footer a{color:#d7caff}
 <header>
  <div class="logo">✍ WriteWise</div>
  <nav>
-  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#services">Analysis</a>
   <a href="#pricing">Pricing</a>
   <a href="#order">Order</a>
-  <a href="#contact">Contact</a>
  </nav>
 </header>
 
+<main>
 <div class="hero">
- <p>WELCOME TO WRITEWISE</p>
- <h1>Understand Your<br>Handwriting Better.</h1>
- <p>Get a personalised review of your handwriting, including readability, spacing, consistency and practical suggestions to improve your writing.</p>
+ <div class="tag">WELCOME TO WRITEWISE</div>
+ <h1>Every Handwriting<br>Has a Story.</h1>
+ <p>Explore traditional graphology-inspired interpretations of handwriting through a personalised report prepared by our team.</p>
  <a href="#order" class="btn">Get Your Analysis →</a>
 </div>
 
-<section id="services">
+<section id="about">
  <div class="heading">
-  <h2>What We Offer</h2>
-  <p>A detailed review of your handwriting.</p>
+  <h2>Discover the World of Handwriting</h2>
+  <p>A closer look at writing patterns through traditional graphology.</p>
  </div>
- <div class="cards">
+ <div class="grid">
   <div class="card">
-   <div class="icon">✍️</div>
+   <div class="emoji">✒️</div>
    <h3>Writing Style</h3>
-   <p>Observations about letter formation and writing consistency.</p>
+   <p>Explore the appearance and formation of handwritten letters.</p>
   </div>
   <div class="card">
-   <div class="icon">📖</div>
-   <h3>Readability</h3>
-   <p>Review of how clear and easy your writing is to read.</p>
+   <div class="emoji">🔎</div>
+   <h3>Detailed Observations</h3>
+   <p>Examine visible handwriting features and patterns.</p>
   </div>
   <div class="card">
-   <div class="icon">📏</div>
-   <h3>Spacing & Alignment</h3>
-   <p>Observations about spacing between letters, words and lines.</p>
+   <div class="emoji">📄</div>
+   <h3>Personal Report</h3>
+   <p>Receive a customised report explaining traditional interpretations.</p>
+  </div>
+ </div>
+</section>
+
+<section id="services" style="background:#f2eff9">
+ <div class="heading">
+  <h2>What We Examine</h2>
+  <p>Different features considered in traditional graphology.</p>
+ </div>
+ <div class="grid">
+  <div class="card">
+   <div class="emoji">↗️</div>
+   <h3>Letter Slant</h3>
+   <p>Observations about the direction and consistency of letter slant.</p>
   </div>
   <div class="card">
-   <div class="icon">💡</div>
-   <h3>Improvement Tips</h3>
-   <p>Useful suggestions to help improve your handwriting.</p>
+   <div class="emoji">🔠</div>
+   <h3>Letter Size</h3>
+   <p>Explore differences in the size and proportions of letters.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">📐</div>
+   <h3>Spacing</h3>
+   <p>Look at the spaces between letters, words and lines.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🖋️</div>
+   <h3>Stroke Patterns</h3>
+   <p>Observe visible writing strokes and pressure-related features where discernible.</p>
   </div>
  </div>
 </section>
 
 <section id="pricing">
  <div class="heading">
-  <h2>Simple & Transparent Pricing</h2>
-  <p>One price, personalised service.</p>
+  <h2>Our Pricing</h2>
+  <p>Simple pricing for a personalised report.</p>
  </div>
  <div class="price">
-  <p>PERSONAL HANDWRITING REVIEW</p>
+  <div class="tag">PERSONAL HANDWRITING REPORT</div>
   <div class="amount">₹200</div>
   <p>One-time payment</p>
   <br>
-  <p>✓ Personalised analysis</p>
-  <p>✓ Readability assessment</p>
-  <p>✓ Writing improvement suggestions</p>
-  <p>✓ Report through email and WhatsApp</p>
+  <p>✓ Handwriting feature observations</p>
+  <p>✓ Traditional graphology interpretations</p>
+  <p>✓ Personalised written report</p>
+  <p>✓ WhatsApp report delivery</p>
+  <p>✓ Email report delivery</p>
   <br>
-  <a class="btn" href="#order">Order Now</a>
+  <a href="#order" class="btn">Order Your Report</a>
  </div>
 </section>
 
-<section id="order">
+<section id="order" style="background:#f2eff9">
  <div class="heading">
-  <h2>Submit Your Handwriting</h2>
-  <p>Complete the details below to request your analysis.</p>
+  <h2>Request Your Analysis</h2>
+  <p>Submit your details to place an order.</p>
  </div>
-
  <div class="formbox">
   <form id="orderForm">
-   <label>Your Name</label>
-   <input id="name" required placeholder="Enter your name">
+   <label for="name">Full Name</label>
+   <input id="name" required maxlength="80" placeholder="Enter your name">
 
-   <label>Email Address</label>
-   <input id="email" type="email" required placeholder="your@email.com">
+   <label for="email">Email Address</label>
+   <input id="email" type="email" required placeholder="Enter your email">
 
-   <label>WhatsApp Number</label>
-   <input id="phone" type="tel" required placeholder="Your WhatsApp number">
+   <label for="phone">WhatsApp Number</label>
+   <input id="phone" type="tel" required placeholder="Enter your WhatsApp number">
 
-   <label>Upload Handwriting Photo</label>
+   <label for="photo">Handwriting Photo</label>
    <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
-   <p class="note">Upload a clear photo of your handwriting. Avoid including personal or sensitive information.</p>
+   <p class="note">Choose a clear image. Please do not include passwords, addresses or other sensitive information.</p>
 
-   <label>Additional Instructions (optional)</label>
-   <textarea id="message" rows="3" placeholder="Anything you want us to know?"></textarea>
+   <label for="message">Additional Message (optional)</label>
+   <textarea id="message" rows="3" maxlength="500" placeholder="Any additional information?"></textarea>
 
    <div class="payment">
-    <h3>💳 Payment Details</h3>
-    <p>Service price: <strong>₹200</strong></p>
+    <h3>💳 Payment Information</h3>
+    <h2>₹200</h2>
     <p>Payment method: UPI</p>
-    <p class="note">Replace the placeholder UPI details with your guardian-approved business payment details before publishing.</p>
-    <p><strong>UPI ID: [YOUR UPI ID]</strong></p>
-    <p>Payment must be verified before analysis begins.</p>
+    <p><strong>UPI ID: [ADD APPROVED UPI ID]</strong></p>
+    <p class="note">Your parent or guardian should configure and manage the payment account. Payment must be verified before work begins.</p>
    </div>
 
-   <button class="btn" type="submit" style="width:100%">Continue to WhatsApp →</button>
-   <p class="note">After continuing, attach your handwriting photo and payment proof in WhatsApp. You can also email the photo and payment reference.</p>
+   <button class="btn" type="submit" style="width:100%">Continue with WhatsApp →</button>
+   <p class="note">After opening WhatsApp, attach your handwriting image and payment reference. Send the same image to our support email as well.</p>
   </form>
  </div>
-</section>
-
-<section>
- <div class="heading">
-  <h2>How It Works</h2>
-  <p>Four simple steps.</p>
- </div>
- <div class="cards">
-  <div class="card"><h3>01. Submit</h3><p>Send your handwriting photo and contact details.</p></div>
-  <div class="card"><h3>02. Pay</h3><p>Pay ₹200 through the approved UPI account.</p></div>
-  <div class="card"><h3>03. Analysis</h3><p>Our team reviews your handwriting characteristics.</p></div>
-  <div class="card"><h3>04. Receive</h3><p>Receive your report through email and WhatsApp.</p></div>
+ <div class="warning">
+  <strong>Important:</strong> Graphology is not scientifically validated as a way to determine personality. Our reports are for entertainment and personal curiosity, not factual personality assessments, psychological evaluations or professional decisions.
  </div>
 </section>
 
 <section id="contact">
  <div class="heading">
   <h2>Customer Support</h2>
-  <p>Have a question? Contact our support team.</p>
+  <p>We're here to help with your order.</p>
  </div>
- <div class="cards">
+ <div class="grid">
   <div class="card">
-   <h3>📱 WhatsApp Support</h3>
-   <p>For orders and general questions.</p>
-   <br><a class="btn" href="https://wa.me/91YOURNUMBER">Contact Us</a>
+   <h3>📱 WhatsApp</h3>
+   <p>Questions about orders and payments.</p><br>
+   <a class="btn" href="https://wa.me/91YOURNUMBER">Chat with us</a>
   </div>
   <div class="card">
-   <h3>📧 Email Support</h3>
-   <p>For questions and report delivery.</p>
-   <br><a class="btn" href="mailto:YOUR_EMAIL@gmail.com">Email Us</a>
+   <h3>📧 Email</h3>
+   <p>For support and report delivery.</p><br>
+   <a class="btn" href="mailto:YOUREMAIL@gmail.com">Email us</a>
   </div>
  </div>
 </section>
+</main>
 
 <footer>
- <div class="logo" style="color:#cbbaff">✍ WriteWise</div>
- <p>Helping you understand and improve your handwriting.</p>
- <p class="small" style="color:#ccc;margin-top:15px">
-  Handwriting observations are educational, not scientific personality or intelligence assessments.
-  <br>Customer information is used only to process requests and should be handled securely.
- </p>
- <p class="small" style="color:#ccc;margin-top:15px">© 2026 WriteWise. All rights reserved.</p>
+ <div class="logo" style="color:#c8b6ff">✍ WriteWise</div>
+ <p>Every Handwriting Has a Story.</p>
+ <p>© 2026 WriteWise. All rights reserved.</p>
+ <p>Graphology-inspired entertainment only. Not a scientific personality test.</p>
 </footer>
 
 <script>
@@ -197,23 +214,22 @@ document.getElementById("orderForm").addEventListener("submit",function(e){
  const photo=document.getElementById("photo").files[0];
  const message=document.getElementById("message").value.trim();
 
- if(!photo){alert("Please select a handwriting photo.");return;}
- if(photo.size>5*1024*1024){alert("Please upload an image smaller than 5 MB.");return;}
+ if(!photo){alert("Please select your handwriting photo.");return;}
+ if(photo.size>5*1024*1024){alert("Image must be smaller than 5 MB.");return;}
 
  const text=
- "Hello WriteWise! I want to order a handwriting analysis.\n\n"+
+ "Hello WriteWise! I would like to order a handwriting report.\n\n"+
  "Name: "+name+
  "\nEmail: "+email+
- "\nPhone: "+phone+
- "\nService: Handwriting Analysis"+
+ "\nWhatsApp: "+phone+
+ "\nService: Graphology-inspired handwriting report"+
  "\nPrice: Rs. 200"+
- "\nNotes: "+message+
+ "\nAdditional message: "+message+
  "\n\nI will attach my handwriting photo and payment reference.";
 
- // Replace with your actual WhatsApp business number.
  const businessNumber="91YOURNUMBER";
  window.open("https://wa.me/"+businessNumber+"?text="+encodeURIComponent(text),"_blank");
- alert("Please attach your handwriting photo and payment proof in WhatsApp. You can also email the photo to our support address.");
+ alert("Please attach your handwriting photo and payment reference in WhatsApp. You should also email the photo to our support address.");
 });
 </script>
 </body>
